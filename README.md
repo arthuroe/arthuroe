@@ -12,7 +12,7 @@ Software engineer with 6+ years building backend systems, data pipelines, and AP
 ### 🧰 Core stack
 
 **Languages & frameworks**
-`Python` · `TypeScript/JavaScript` · `FastAPI` · `Flask` · `Django` · `Node.js` · `NestJS`
+`Python` · `TypeScript/JavaScript` · `FastAPI` · `Flask` · `Django` · `Node.js` · `NestJS` · `React` · `Next.js`
 
 **Data & pipelines**
 `PostgreSQL` · `Apache Airflow` · `Celery` · `pgvector` · `Redis`
@@ -27,7 +27,7 @@ Software engineer with 6+ years building backend systems, data pipelines, and AP
 
 ### 📌 Featured projects
 
-**[Portfolio Assistant](https://github.com/arthuroe/portfolio-agent)** — A RAG chatbot grounded in my actual CV, so visitors to my portfolio can ask real questions and get real answers instead of a static bio. Built with FastAPI, pgvector on Postgres, Voyage AI embeddings, and Groq for generation. [Try it live](https://arthuroe.github.io#projects).
+**[Portfolio Assistant](https://github.com/arthuroe/portfolio-agent)** — A RAG chatbot grounded in my actual CV, so visitors to my portfolio can ask real questions and get real answers instead of a static bio. Built with FastAPI, pgvector on Postgres, Voyage AI embeddings, and Groq for generation. [Try it live](https://arthuroe.github.io).
 
 **[RemoteRadar](https://github.com/arthuroe/remoteradar)** _(work in progress)_ — An Airflow pipeline that pulls remote job postings from multiple sources and enriches each one with an LLM to extract required skills, seniority, and genuine remote-friendliness, then surfaces the results on a dashboard. Built to answer a real question I had about my own job search.
 
